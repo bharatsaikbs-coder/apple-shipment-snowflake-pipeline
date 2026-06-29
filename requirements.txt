@@ -1,0 +1,4 @@
+pandas
+numpy
+snowflake-connector-python
+python-dotenv
